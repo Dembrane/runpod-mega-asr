@@ -1,0 +1,11 @@
+{
+  "input": {
+    "audio": "https://github.com/runpod-workers/sample-inputs/raw/refs/heads/main/audio/Arthur.mp3",
+    "language": "en",
+    "hotwords": "RunPod,Directus,Sameer,Dembrane,Mega-ASR",
+    "metadata_str": "This is a test metadata string",
+    "enable_timestamps": true,
+    "disable_hallucination_detection": false,
+    "disable_translation": false
+  }
+}
